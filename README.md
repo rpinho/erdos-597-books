@@ -1,6 +1,6 @@
 # Erdős 597: books, K4−e and C4
 
-Status: Lean-checked. Not yet refereed by a set theorist. I have not found these cases in the literature, but I could not read erdosproblems.com or Baumgartner 1989, so "new" is unconfirmed.
+Status: Lean-checked. A second model from a different family (Kimi K3.1) rebuilt the argument, audited the Lean statement against the definition and searched for prior art. It found no gap and no earlier ZFC proof. No set theorist has read it yet. Baumgartner (1989) gives every finite target under MA(ℵ₁); I found no ZFC proof for these cases, but I could not read erdosproblems.com or the full text of Baumgartner and Komjáth, so "new" is not confirmed.
 
 ## Result
 
@@ -21,3 +21,5 @@ The Erdős–Hajnal proof uses triangle-freeness in two places, and both only ne
 `Diamond597.lean` imports the formal-conjectures statement file for 597 and uses its own definition `Erdos597.OrdinalGraphRamsey`. It proves `diamond_rel`, `c4_rel` and `book_rel`. `#print axioms` shows only propext, Classical.choice and Quot.sound. It compiles against formal-conjectures commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53 (Lean v4.33.1). The Erdős–Hajnal part is adapted from the proof filed on Left to Solve.
 
 To check: put the file in a formal-conjectures checkout at that commit, build `FormalConjectures.ErdosProblems.«597»`, then `lake env lean Diamond597.lean`.
+
+Ricardo Pinho (rpinho). Proof and Lean written with Claude; refereed as above.
