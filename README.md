@@ -1,6 +1,6 @@
 # Erdős 597: books, K4−e and C4
 
-Status: Lean-checked. A second model from a different family (Kimi K3.1) rebuilt the argument, audited the Lean statement against the definition and searched for prior art. It found no gap and no earlier ZFC proof. No set theorist has read it yet. Baumgartner (1989) gives every finite target under MA(ℵ₁); I found no ZFC proof for these cases, but I could not read erdosproblems.com or the full text of Baumgartner and Komjáth, so "new" is not confirmed.
+Status: Lean-checked, but probably known. A second model from a different family (Kimi K3.1) found no gap and no earlier ZFC proof. A third (GPT, codex) also found no gap, and reports that the diamond and C4 cases follow from the Baumgartner–Hajnal ZFC relation ω₁² → (ω₁ω, 3, 3)² (via a secondhand account of Komjáth's 2025 problem list), and that the book family follows from the neighbourhood theorem (4.3) in Erdős–Hajnal 1971. I have not checked those sources myself. So the value here is the machine-checked Lean proof against the catalog statement, not a new mathematical result. No set theorist has read it.
 
 ## Result
 
