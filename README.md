@@ -1,6 +1,6 @@
 # Erdős 597: books, K4−e and C4
 
-Status: Lean-checked, but probably known. A second model from a different family (Kimi K3.1) found no gap and no earlier ZFC proof. A third (GPT, codex) also found no gap, and reports that the diamond and C4 cases follow from the Baumgartner–Hajnal ZFC relation ω₁² → (ω₁ω, 3, 3)² (via a secondhand account of Komjáth's 2025 problem list), and that the book family follows from the neighbourhood theorem (4.3) in Erdős–Hajnal 1971. I have not checked those sources myself. So the value here is the machine-checked Lean proof against the catalog statement, not a new mathematical result. No set theorist has read it.
+Status: Lean-checked, and known. The diamond (K4−e) and C4 cases follow in two lines from the ZFC relation ω₁² → (ω₁ω, 3, 3)² of Baumgartner and Hajnal (Contemp. Math. 65, 1987, 157–167; zbMATH Zbl 0635.03042; recorded in Komjáth, Bull. Symb. Logic 31 (2025), Problem 13 commentary): in a blue graph with no K4−e, blue triangles are edge-disjoint, so the blue edges split into two triangle-free colours. The book family B_m is a routine corollary of the neighbourhood theorem (4.3) in Erdős–Hajnal 1971 (p. 182): with no B_m, each blue neighbourhood is a union of m independent sets, so it has order type below ω₁ω, which is what (4.3) needs. So this is not a new mathematical result. What is here is a machine-checked Lean proof against the catalog statement. Three referees (two model families besides the author's) found no gap.
 
 ## Result
 
